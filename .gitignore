@@ -1,0 +1,74 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/cases.db
+data/dpisd/
+data/audio_cache/
+.venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Generated patient reports and records
+outputs/
+
+# Private or real conversation data
+data/dpisd/
+data/samples/audio/
+data/samples/real_*
+data/samples/user*
+
+# Downloaded benchmark audio
+data/asr_benchmark/fleurs_kn/*.wav
+
+# Local databases and caches
+*.db
+*.sqlite
+*.sqlite3
+audio_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Generated patient reports and records
+outputs/
+
+# Private or real conversation data
+data/dpisd/
+data/samples/audio/
+data/samples/real_*
+data/samples/user*
+
+# Downloaded benchmark audio
+data/asr_benchmark/fleurs_kn/*.wav
+
+# Local databases and caches
+*.db
+*.sqlite
+*.sqlite3
+audio_cache/
+
+# All sample and reference medical conversation data
+data/samples/
+data/gold/
+
+# Generated evaluation results and transcripts
+eval/*.json
+eval/*.md
+eval/asr_runs/
+
+# Audit outputs and snapshots
+audit/results.json
+audit/snapshots/

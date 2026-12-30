@@ -1,0 +1,3 @@
+[
+  {"audio": "data/samples/audio/dpisd_kannada_convo_001.mp3", "reference": "data/samples/real_kannada_convo_001.txt", "tags": ["conversation"]}
+]

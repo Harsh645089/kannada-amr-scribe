@@ -1,0 +1,10 @@
+streamlit>=1.50
+pandas>=2.0
+fpdf2>=2.8.0
+uharfbuzz>=0.39        # Kannada text shaping in the PDF
+faster-whisper>=1.0    # local speech-to-text (model downloaded once from the Hugging Face hub)
+pytest>=8.0
+jsonschema>=4.0
+# Optional (not needed for the default path):
+#   pyannote.audio   -> neural speaker diarization (needs a free Hugging Face token)
+#   transformers torch -> run an Indic fine-tuned Whisper checkpoint (backend="transformers")
